@@ -7,7 +7,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
-const MODEL = "gemini-3.8-flash";
+const MODEL = "gemini-2.5-flash";
 const RETRY_AFTER_HOURS = 24;
 const MAX_RUNTIME_MS = 45_000;
 
