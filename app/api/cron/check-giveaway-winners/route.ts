@@ -97,9 +97,7 @@ mora sadržavati URL objave.
                     },
                 ],
                 tools: [{ google_search: {} }],
-               generationConfig: {
-    			temperature: 0.1,
-		},
+      
             }),
             signal: AbortSignal.timeout(25_000),
         }
