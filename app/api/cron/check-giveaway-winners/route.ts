@@ -191,6 +191,13 @@ export async function GET(request: Request) {
         now.getTime() - RETRY_AFTER_HOURS * 60 * 60 * 1000
     );
 
+const url = new URL(request.url);
+const limitParam = Number(url.searchParams.get("limit"));
+const limit =
+    Number.isInteger(limitParam) && limitParam > 0
+        ? Math.min(limitParam, 10)
+        : undefined;
+
     const where = {
         endsAt: { lt: now },
         winnerAnnouncementUrl: null,
@@ -221,6 +228,7 @@ export async function GET(request: Request) {
             orderBy: {
                 endsAt: "asc",
             },
+take:limit,
         });
 
         let checked = 0;
