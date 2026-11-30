@@ -124,6 +124,7 @@ model Giveaway {
   rules       String?
   originalUrl String
   imageUrl    String?
+  facebookPhotoIds String[] @default([])
   startsAt    DateTime?
   endsAt      DateTime?
   active      Boolean   @default(true)
@@ -178,6 +179,7 @@ model GiveawayImport {
 
   description String?
   imageUrl    String?
+  facebookPhotoIds String[] @default([])
   originalUrl String
   publishedAt DateTime?
 

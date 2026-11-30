@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/auth/currentUser";
 import ParticipationButton from "./ParticipationButton";
 import LogoutButton from "../components/LogoutButton";
+import GiveawayImage from "@/components/GiveawayImage";
 
 export const dynamic = "force-dynamic";
 
@@ -136,9 +137,10 @@ export default async function GiveawaysPage() {
                 key={giveaway.id}
                 className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
               >
-                {giveaway.imageUrl ? (
-                  <img
-                    src={giveaway.imageUrl}
+                {giveaway.facebookPhotoIds?.[0] || giveaway.imageUrl ? (
+                  <GiveawayImage
+                    photoId={giveaway.facebookPhotoIds?.[0]}
+                    imageUrl={giveaway.imageUrl}
                     alt={giveaway.title}
                     className="h-56 w-full bg-gray-100 object-cover"
                   />

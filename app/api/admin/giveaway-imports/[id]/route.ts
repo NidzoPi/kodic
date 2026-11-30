@@ -140,6 +140,7 @@ export async function POST(
           prize,
           description: importedPost.description,
           imageUrl: importedPost.imageUrl,
+          facebookPhotoIds: importedPost.facebookPhotoIds,
           originalUrl: importedPost.originalUrl,
           rules: rules || null,
           startsAt,
