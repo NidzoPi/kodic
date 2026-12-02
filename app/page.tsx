@@ -87,7 +87,7 @@ export default async function HomePage() {
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold">
-            Dobro došli na Kodic!
+            Dobro došli na Kodić!
           </h1>
 
           <h2 className="mt-6 text-2xl md:text-4xl font-semibold">

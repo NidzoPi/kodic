@@ -59,6 +59,12 @@ export default async function AdminLayout({
                                 Facebook objave
                             </Link>
                             <Link
+                                href="/admin/giveaways/winners"
+                                className="block hover:text-gray-300"
+                            >
+                                Istekle nagradne igre
+                            </Link>
+                            <Link
                                 href="/admin/giveaways/test-import"
                                 className="block text-sm text-gray-400 hover:text-white"
                             >

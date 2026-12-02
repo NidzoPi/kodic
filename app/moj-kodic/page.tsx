@@ -3,6 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/auth/currentUser";
+import GiveawayImage from "@/components/GiveawayImage";
 
 export const dynamic = "force-dynamic";
 
@@ -25,6 +26,7 @@ export default async function MojKodicPage() {
           organizer: true,
           prize: true,
           imageUrl: true,
+          facebookPhotoIds: true,
           originalUrl: true,
           endsAt: true,
           active: true,
@@ -133,9 +135,10 @@ export default async function MojKodicPage() {
                   key={item.id}
                   className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm"
                 >
-                  {giveaway.imageUrl ? (
-                    <img
-                      src={giveaway.imageUrl}
+                  {giveaway.facebookPhotoIds?.[0] || giveaway.imageUrl ? (
+                    <GiveawayImage
+                      photoId={giveaway.facebookPhotoIds?.[0]}
+                      imageUrl={giveaway.imageUrl}
                       alt={giveaway.title}
                       className="h-48 w-full bg-gray-100 object-cover"
                     />

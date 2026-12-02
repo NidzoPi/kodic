@@ -34,6 +34,9 @@ model User {
   giveawayParticipations GiveawayParticipation[]
   giveawayFollows        GiveawayFollow[]
 
+  pushSubscriptions         PushSubscription[]
+  giveawayWinnerNotifications GiveawayWinnerNotification[]
+
   clientId String?
   client   Client? @relation(fields: [clientId], references: [id])
 }
@@ -135,12 +138,15 @@ model Giveaway {
   winnerCheckResult    Boolean?
   winnerCheckCheckedAt DateTime?
   winnerCheckSummary   String?
+  winnerCheckCandidates Json?
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
   participations GiveawayParticipation[]
   followers      GiveawayFollow[]
+
+  winnerNotifications GiveawayWinnerNotification[]
 
   sourceImport GiveawayImport?
 }
@@ -194,4 +200,40 @@ model GiveawayImport {
 
   @@index([status, importedAt])
   @@index([sourcePageId])
+}
+enum PushNotificationStatus {
+  PENDING
+  SENT
+  FAILED
+}
+
+model PushSubscription {
+  id        String   @id @default(cuid())
+  endpoint  String   @unique
+  p256dh    String
+  auth      String
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model GiveawayWinnerNotification {
+  id        String   @id @default(cuid())
+  giveawayId String
+  userId     String
+
+  status    PushNotificationStatus @default(PENDING)
+  sentAt    DateTime?
+  error     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  giveaway Giveaway @relation(fields: [giveawayId], references: [id], onDelete: Cascade)
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([giveawayId, userId])
+  @@index([status])
 }
