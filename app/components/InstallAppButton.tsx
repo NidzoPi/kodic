@@ -99,9 +99,7 @@ export default function InstallAppButton() {
         "
       >
         <span>📱</span>
-        <span>
-          {installPrompt ? "Instaliraj Kodić" : "Kako instalirati Kodić?"}
-        </span>
+        <span>Instaliraj Kodić</span>
       </button>
 
       {showInstructions && (
