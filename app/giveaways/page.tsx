@@ -170,6 +170,12 @@ export default async function GiveawaysPage() {
                     </div>
                   )}
 
+                  {giveaway.rules && (
+                    <p className="mt-4 line-clamp-3 whitespace-pre-line text-sm leading-6 text-gray-600">
+                      {giveaway.rules}
+                    </p>
+                  )}
+
                   <div className="mt-5 space-y-2 border-t border-gray-100 pt-4 text-sm text-gray-500">
                     <p>
                       Početak:{" "}
