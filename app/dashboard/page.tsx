@@ -96,6 +96,13 @@ export default function DashboardPage() {
 
       <div className="max-w-5xl mx-auto">
 
+        <Link
+          href="/#ponuda"
+          className="inline-flex items-center gap-2 mb-6 bg-white text-purple-700 px-5 py-2.5 rounded-lg shadow hover:bg-purple-50 transition font-medium"
+        >
+          ← Nazad na Kodić
+        </Link>
+
         <h1 className="text-4xl font-bold text-gray-400 mb-8">
           Vrijeme je za nagrade i popuste 🎁👋
         </h1>

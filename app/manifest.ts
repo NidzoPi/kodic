@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Kodić",
     short_name: "Kodić",
     description: "Popusti, nagrade i pogodnosti na jednom mjestu.",
-    start_url: "/dashboard",
+    start_url: "/#ponuda",
     display: "standalone",
     background_color: "#ffffff",
     theme_color: "#000000",
