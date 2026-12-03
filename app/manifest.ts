@@ -12,13 +12,13 @@ export default function manifest(): MetadataRoute.Manifest {
     orientation: "portrait",
     icons: [
       {
-        src: "/icons/ikona2.png",
+        src: "/icons/logo.png",
         sizes: "192x192",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/icons/ikona1.png",
+        src: "/icons/logo.png",
         sizes: "512x512",
         type: "image/png",
         purpose: "maskable",

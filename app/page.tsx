@@ -32,7 +32,7 @@ export default async function HomePage() {
 
           <nav className="hidden md:flex items-center gap-7 text-gray-700 font-medium">
             <a href="#ponuda" className="hover:text-purple-700">
-              Šta je Kodic?
+              Šta je Kodić?
             </a>
             <a href="#partneri" className="hover:text-purple-700">
               Za partnere
@@ -104,14 +104,14 @@ export default async function HomePage() {
               href={user ? "/dashboard" : "/register"}
               className="bg-white text-purple-700 px-8 py-3 rounded-xl font-bold hover:bg-purple-50 transition"
             >
-              Pridruži se Kodicu
+              Pridruži se Kodiću
             </Link>
 
             <Link
               href="#ponuda"
               className="border border-white px-8 py-3 rounded-xl font-semibold hover:bg-white/10 transition"
             >
-              Istraži Kodic
+              Istraži Kodić
             </Link>
           </div>
 
@@ -127,7 +127,7 @@ export default async function HomePage() {
 
           <div className="text-center max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
-              Šta možeš raditi na Kodicu?
+              Šta možeš raditi na Kodiću?
             </h2>
 
             <p className="mt-4 text-gray-600">
@@ -205,7 +205,7 @@ export default async function HomePage() {
         <div className="max-w-6xl mx-auto">
 
           <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-900">
-            Dva načina da koristiš Kodic
+            Dva načina da koristiš Kodić
           </h2>
 
           <div className="grid md:grid-cols-2 gap-12 mt-14">
@@ -221,7 +221,7 @@ export default async function HomePage() {
                     1. Registruj se
                   </h4>
                   <p className="text-gray-600 mt-2">
-                    Kreiraj besplatan Kodic nalog.
+                    Kreiraj besplatan Kodić nalog.
                   </p>
                 </div>
 
@@ -291,7 +291,7 @@ export default async function HomePage() {
         <div className="max-w-4xl mx-auto text-center">
 
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
-            Postanite Kodic partner
+            Postanite Kodić partner
           </h2>
 
           <p className="mt-5 text-gray-600 leading-7">
@@ -313,9 +313,9 @@ export default async function HomePage() {
       {/* DISCLAIMER */}
       <section className="py-10 px-6 text-center">
         <p className="max-w-3xl mx-auto text-sm text-gray-500">
-          Kodic je platforma za promociju pogodnosti i informisanje
+          Kodić je platforma za promociju pogodnosti i informisanje
           o nagradnim igrama. Nagradne igre koje organizuju treće
-          strane nisu organizovane niti vođene od strane Kodica.
+          strane nisu organizovane niti vođene od strane Kodića.
           Za uslove, izbor pobjednika i dodjelu nagrada odgovorni
           su njihovi organizatori.
         </p>
@@ -331,7 +331,7 @@ export default async function HomePage() {
             </h3>
 
             <p className="text-sm text-gray-400 mt-2">
-              © {new Date().getFullYear()} Kodic. Sva prava zadržana.
+              © {new Date().getFullYear()} Kodić. Sva prava zadržana.
             </p>
           </div>
 
